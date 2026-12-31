@@ -1,5 +1,5 @@
 # Proyek IoT - Tim 2
-## Tema: Sistem Kebocoran dan Sisa Isi Gas LPG 
+## Tema: Sistem Kebocoran dan Isi Gas LPG 
 
 Anggota dan Peran:
 1. Ahmad Fadlan - 2410020021 - Backend, Dashboard dan Analitik
